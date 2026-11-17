@@ -566,7 +566,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CubeMesh
   lineMat: {fileID: 2100000, guid: 49325d933975d04489dff1f90df6c571, type: 2}
   position: {x: 0, y: 0, z: 0}
-  scale: 3
+  scale: 1
+  xRotation: 0
   yRotation: 0
   focalLength: 26
 --- !u!4 &2029805724
